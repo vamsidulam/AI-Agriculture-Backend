@@ -1,0 +1,101 @@
+image_path,pest_name,affected_crops,recommended_pesticides
+dataset/pests/pest_1.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_2.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_3.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_4.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_5.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_6.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_7.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_8.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_9.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_10.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_11.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_12.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_13.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_14.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_15.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_16.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_17.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_18.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_19.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_20.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_21.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_22.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_23.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_24.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_25.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_26.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_27.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_28.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_29.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_30.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_31.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_32.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_33.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_34.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_35.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_36.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_37.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_38.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_39.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_40.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_41.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_42.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_43.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_44.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_45.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_46.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_47.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_48.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_49.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_50.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_51.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_52.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_53.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_54.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_55.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_56.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_57.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_58.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_59.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_60.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_61.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_62.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_63.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_64.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_65.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_66.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_67.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_68.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_69.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_70.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_71.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_72.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_73.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_74.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_75.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_76.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_77.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_78.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_79.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_80.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_81.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_82.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_83.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_84.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_85.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_86.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_87.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_88.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_89.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_90.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
+dataset/pests/pest_91.jpg,Aphid,Wheat, Maize, Rice,Imidacloprid, Carbaryl
+dataset/pests/pest_92.jpg,Leafhopper,Rice, Sugarcane,Dimethoate, Mancozeb
+dataset/pests/pest_93.jpg,Caterpillar,Tomato, Cotton,Bt-Kurstaki, Chlorpyrifos
+dataset/pests/pest_94.jpg,Whitefly,Cotton, Tomato,Imidacloprid, Thiamethoxam
+dataset/pests/pest_95.jpg,Mite,Vegetables, Tea,Abamectin, Hexythiazox
+dataset/pests/pest_96.jpg,Bollworm,Cotton, Maize,Indoxacarb, Spinosad
+dataset/pests/pest_97.jpg,Stem Borer,Rice, Maize,Cartap Hydrochloride, Chlorpyrifos
+dataset/pests/pest_98.jpg,Jassid,Mango, Vegetables,Imidacloprid, Dimethoate
+dataset/pests/pest_99.jpg,Red Spider Mite,Tomato, Chillies,Abamectin, Hexythiazox
+dataset/pests/pest_100.jpg,Rice Weevil,Rice, Wheat,Phostoxin, Malathion
